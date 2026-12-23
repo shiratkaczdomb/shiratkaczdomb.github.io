@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shira Tkacz-Domb, PhD</title>
+<meta name="description" content="Shira Tkacz-Domb, PhD. Cognitive psychologist and research scientist. I design studies and analyze data to understand how people perceive, attend and remember, and why they differ.">
+<meta property="og:title" content="Shira Tkacz-Domb, PhD"><meta property="og:description" content="Shira Tkacz-Domb, PhD. Cognitive psychologist and research scientist. I design studies and analyze data to understand how people perceive, attend and remember, and why they differ."><meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+/* Navy, white, and the mid grey and fixation red of the experimental displays. */
+:root{color-scheme:light dark;--brand:#1b2b52;--grey:#7f7f7f;--red:#e5341d;--bg:light-dark(#fff,#0c1a21);--ink:light-dark(#12242d,#edf2f4);--soft:light-dark(#50626b,#a9b9c1);--line:light-dark(#d3d9dc,#2d424d);--act:light-dark(#1b2b52,#edf2f4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.14;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:28px}h3{font-size:19px;line-height:1.35;letter-spacing:0}p{margin:0 0 1em;max-width:66ch}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .25s}a:hover{text-decoration-color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{width:min(1120px,100% - 40px);margin-inline:auto}.soft{color:var(--soft)}.small{font-size:15px}
+.b{--c:var(--act);--k:var(--bg);display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border:1.5px solid var(--c);border-radius:4px;color:var(--c);background:linear-gradient(var(--c),var(--c)) left/0 100% no-repeat;font:600 16px/1.25 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background-size .35s cubic-bezier(.3,0,.1,1),color .25s}
+.b:hover,.b[aria-pressed=true]{background-size:100% 100%;color:var(--k)}.on{--c:#fff;--k:var(--brand)}
+.b:disabled{opacity:.4;pointer-events:none}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;flex-wrap:wrap}.seg .b{border-radius:0;margin-left:-1.5px}.seg .b:first-child{border-radius:4px 0 0 4px;margin-left:0}.seg .b:last-child{border-radius:0 4px 4px 0}
+.view[hidden]{display:none}.view{scroll-margin-top:240px}
+::view-transition-group(*){animation-duration:.42s;animation-timing-function:cubic-bezier(.3,0,.1,1)}::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);view-transition-name:top}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:0 24px;min-height:62px;flex-wrap:wrap}
+header strong a{text-decoration:none}nav{display:flex;gap:6px}
+nav a{position:relative;display:flex;align-items:center;min-height:46px;padding:0 12px;text-decoration:none}
+nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:7px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.3,0,.1,1)}
+nav a:hover::after,nav a[aria-current]::after{transform:none}
+@media(max-width:640px){header strong{display:none}nav{width:100%;justify-content:space-between}nav a{padding-inline:6px}nav a::after{left:6px;right:6px}}
+</style>
+<header><div class="in"><strong><a href="#about">Shira Tkacz&#8209;Domb</a></strong>
+<nav aria-label="Main"><a href="#about" aria-current="page">About</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#cv">CV</a></nav></div></header>
+
+<main>
+<div class="view" id="about">
+<style>
+.hero{background:var(--brand);color:#fff}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,320px);gap:clamp(32px,7vw,100px);align-items:center;padding-block:clamp(44px,6vw,76px)}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.04;letter-spacing:-.025em}.hero .role{margin:18px 0 14px;font-size:clamp(19px,1.8vw,22px);font-weight:600}
+.hero .lead{font-size:clamp(20px,2vw,25px);line-height:1.42;max-width:32ch;margin-bottom:30px;color:#d5dcec}
+.photo{position:relative;aspect-ratio:1;background:var(--grey);display:grid;place-items:center;overflow:hidden}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo svg{width:26px}.photo span{position:absolute;left:0;right:0;top:calc(50% + 24px);text-align:center;font-size:15px}
+@media(max-width:720px){.hero .in{grid-template-columns:1fr}.photo{width:min(260px,70%);order:-1}}
+</style>
+<section class="hero"><div class="in">
+  <div><h1>Shira<br>Tkacz&#8209;Domb, PhD</h1><p class="role">Cognitive psychologist and research scientist</p>
+  <p class="lead">I design studies and analyze data to understand how people perceive, attend and remember, and why they differ.</p>
+  <div class="row"><a class="b on" href="#projects">See the projects</a><a class="b on" href="mailto:shira.tkaczdomb@email.gwu.edu">Email me</a></div></div>
+  <div class="photo"><img src="photo.jpg" alt="Shira Tkacz-Domb"></div>
+</div></section>
+<style>.mt{margin-top:10px!important;font-size:16px!important}</style>
+<style>.bio{display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px clamp(32px,6vw,80px);padding-block:clamp(48px,6vw,80px)}.bio p:last-child{margin:0}@media(max-width:760px){.bio{grid-template-columns:1fr}}</style>
+<section class="in bio"><h2>Background</h2><div>
+<p>I am a cognitive psychologist with 15 years of research experience. I design experiments and surveys, and analyze complex behavioral data with methods such as regression and mixed-effects models.</p>
+<p>My research asks how attention, perception and memory work together, how they change with age, and why performance differs from one person to the next.</p>
+<p>I teach at the George Washington University, where I was a postdoctoral fellow until 2026, and work as an independent consultant on healthcare surveys. I was previously a postdoctoral fellow at York University, and I received my PhD in Cognitive Psychology from the University of Haifa.</p></div>
+<h2>Tools</h2><div><p>R, Python, MATLAB, SPSS, Data Desk, Excel, JavaScript, PsychoPy, Labvanced, EyeLink, AWS, OSF, GitHub, SQL (basic)</p></div></section>
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px}.card{text-decoration:none;display:block}
+.disp{display:block;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line);background:#fff;transition:border-color .3s,box-shadow .3s}.disp svg{display:block;width:100%;height:100%}
+.card h3{margin:16px 0 4px;text-decoration:underline transparent 2px;text-underline-offset:5px;transition:text-decoration-color .3s}.card p{margin:0;font-size:16px;line-height:1.5;color:var(--soft)}
+.card .m{margin-top:8px;font-size:15px;color:var(--ink)}.card:hover h3{text-decoration-color:var(--red)}.card:hover .disp{border-color:var(--act);box-shadow:0 0 0 1px var(--act)}
+.sec{padding-bottom:clamp(56px,7vw,92px)}.sec>h2{margin-bottom:26px}
+@media(max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="in sec"><h2>Recent projects</h2><div class="cards" id="recent"></div></section>
+</div>
+
+<div class="view" id="projects" hidden>
+<style>.head{padding-block:clamp(40px,5vw,68px) 34px}.head h1{font-size:clamp(34px,4.6vw,52px);margin-bottom:12px}.head p{margin:0;font-size:18px;color:var(--soft)}</style>
+<div class="in head"><h1>Projects</h1><p>Each page includes a short interactive demonstration based on the study.</p></div>
+<div class="in sec"><div class="cards" id="all"></div></div>
+</div>
+
+<style>
+.proj .head{padding-bottom:26px}.back{display:inline-block;margin-bottom:18px;font-size:16px}
+.lab{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(250px,1fr);gap:24px clamp(24px,4vw,52px);align-items:start}
+.stage{position:relative;border:1px solid var(--line);aspect-ratio:16/10;overflow:hidden;user-select:none;-webkit-user-select:none}.stage svg{display:block;width:100%;height:100%}
+.ctl{display:grid;gap:18px;justify-items:start}.ctl p{margin:0}.ctl .st{min-height:5.2em}.ctl .lbl{font-weight:600;margin-bottom:6px}
+.txt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,52px);padding-block:clamp(40px,5vw,64px)}.txt h2{font-size:21px;margin-bottom:10px}.txt p{margin-bottom:.8em}
+.refs{border-top:1px solid var(--line);padding-block:26px clamp(48px,6vw,80px)}.refs h2{font-size:21px;margin-bottom:12px}.refs p{max-width:90ch;margin-bottom:.7em}
+.refs .row{margin-top:26px;justify-content:space-between}
+@media(max-width:860px){.lab,.txt{grid-template-columns:1fr}.ctl .st{min-height:0}}
+@media(max-width:600px){.tall{aspect-ratio:4/5}.stage text.lb{font-size:27px}}
+.sw{display:flex;flex-wrap:wrap;gap:12px}.sw div{font-size:14px;line-height:1.3;width:62px}#ans-crowd{width:100%}.sw i,.sw svg{display:block;width:44px;height:44px;margin-bottom:6px}.sw i{border-radius:50%}
+.meas{display:grid;grid-template-columns:repeat(3,auto);gap:4px 22px;margin:0}.meas dt{font-size:15px;line-height:1.3;color:var(--soft);grid-row:2;max-width:11ch}.meas dd{margin:0;font-size:25px;font-weight:600;line-height:1.2}
+input[type=range]{width:min(280px,100%);height:44px;accent-color:var(--red)}
+</style>
+
+<article class="view proj" id="visual-search" hidden>
+<div class="in head"><a class="back" href="#projects">All projects</a><h1>Visual search across adulthood</h1><p>What a cursor path reveals that response time alone does not.</p><p class="mt">Methods: online study, cursor tracking, age-balanced sample</p></div>
+<div class="in lab"><div class="stage tall" id="s-search" style="background:#fff"></div><div class="ctl"><p>Find the T among the Ls and click it. Some Ls look very much like a T. If there is no T, say so.</p><button class="b" id="noT" disabled>There is no T</button><p class="st" id="t-search" role="status">Move the cursor onto the dot, or tap it, to begin.</p></div></div>
+<div class="in txt"><section><h2>Question</h2><p>Visual search gets slower with age. Can the movement of the cursor show which part of the process changes?</p></section>
+<section><h2>Study</h2><p>400 adults aged 20 to 69, with equal numbers of women and men in each decade, searched for a T among 0, 11, 17 or 23 Ls. We measured how long the cursor stayed on each item, how much its path turned and how often it returned to the target.</p></section>
+<section><h2>Findings</h2><p>With age, people spent longer on both the Ls and the T, and their paths turned more. Older women dwelt longest on the Ls that most resembled the T. Older men returned to the T more often.</p></section></div>
+<div class="in refs"><h2>Presentation</h2><p>Tkacz-Domb, S., Oie, K. S., Kravitz, D. J., &amp; Mitroff, S. R. (2026). Examining age-related differences in visual search behavior using cursor trajectories. Poster, Vision Sciences Society.</p><div class="row"><span></span><a class="b" href="#working-memory">Next: Perception and working memory</a></div></div>
+</article>
+
+<article class="view proj" id="working-memory" hidden>
+<div class="in head"><a class="back" href="#projects">All projects</a><h1>Perception and working memory</h1><p>How what we see now alters what we are holding in mind.</p><p class="mt">Methods: behavioral experiments, analysis of response errors, age-balanced samples</p></div>
+<div class="in lab"><div class="stage" id="s-memory" style="background:#000"></div><div class="ctl"><div><p class="lbl" id="l-sim">Difference between the two colors</p><div class="seg" id="sim" role="group" aria-labelledby="l-sim"></div></div><button class="b" id="go-memory">Start a trial</button><p class="st" id="t-memory" role="status">Remember a color, watch the letters, then pick the color you remember on the wheel.</p><div class="sw" id="sw"></div></div></div>
+<div class="in txt"><section><h2>Question</h2><p>Memory and ongoing perception influence each other. Does that influence change over the adult lifespan?</p></section>
+<section><h2>Study</h2><p>Two experiments, one on color and one on orientation, each with 300 adults aged 20 to 69. People held a color or an orientation in memory while looking for white letters in a stream. The background of the stream was similar to the memory, or less so.</p></section>
+<section><h2>Findings</h2><p>The more similar the background, the more it disrupted memory. This grew with age, but only when similarity was high. Women showed more interference for orientation, and men for color.</p></section></div>
+<div class="in refs"><h2>Presentation</h2><p>Tkacz-Domb, S., Shomstein, S., &amp; Kravitz, D. J. (2024). <a href="https://doi.org/10.1167/jov.24.10.529">The influence of visual perception on working memory throughout the adult lifespan</a>. Journal of Vision, 24(10), 529.</p><div class="row"><span></span><a class="b" href="#faces">Next: Gaze habits and face recognition</a></div></div>
+</article>
+
+<article class="view proj" id="faces" hidden>
+<div class="in head"><a class="back" href="#projects">All projects</a><h1>Gaze habits and face recognition</h1><p>Some people look mostly at the eyes, others at the mouth. It matters when a mask covers half the face.</p><p class="mt">Methods: eye tracking, signal detection, individual differences</p></div>
+<div class="in lab"><div class="stage" id="s-faces" style="background:#fff"></div><div class="ctl"><div><p class="lbl" id="l-cue">Attentional cue</p><div class="seg" id="cue" role="group" aria-labelledby="l-cue"><button class="b" aria-pressed="true">Eyes</button><button class="b" aria-pressed="false">Mouth</button></div></div><div><p class="lbl" id="l-mask">Mask</p><div class="seg" id="mask" role="group" aria-labelledby="l-mask"><button class="b" aria-pressed="false">Off</button><button class="b" aria-pressed="true">On</button></div></div><p class="st" id="t-faces" role="status"></p><p class="small soft">Gaze stays on the central cross. The red frames, shown briefly, draw covert attention. The drawn faces stand in for the photographs used in the study.</p></div></div>
+<div class="in txt"><section><h2>Question</h2><p>Do personal gaze habits affect recognition when part of a face is hidden, and can an attentional cue make up for it?</p></section>
+<section><h2>Study</h2><p>We first tracked where 36 people naturally looked on a talking or still face. They then judged whether two faces, masked or unmasked, showed the same person, while a brief cue drew covert attention to the eyes or the mouth.</p></section>
+<section><h2>Findings</h2><p>Masks lowered performance (d′ of 1.38, against 1.64 without a mask), and more so for people who tend to look at the lower face. Cueing the eyes helped with masks on, but this help faded as the preference for the lower face grew.</p></section></div>
+<div class="in refs"><h2>Paper</h2><p>Tkacz-Domb, S., Freud, E., &amp; Shomstein, S. (2026). <a href="https://doi.org/10.3758/s13414-026-03245-4">Individual gaze preferences and attentional cues interact in masked and unmasked face recognition</a>. Attention, Perception, &amp; Psychophysics, 88(4), 97.</p><div class="row"><span></span><a class="b" href="#attentional-window">Next: The size of the attentional window</a></div></div>
+</article>
+
+<article class="view proj" id="attentional-window" hidden>
+<div class="in head"><a class="back" href="#projects">All projects</a><h1>The size of the attentional window</h1><p>The eyes stay still while covert attention moves. The pupil shows where it went.</p><p class="mt">Methods: pupillometry, eye tracking</p></div>
+<div class="in lab"><div class="stage" id="s-window" style="background:var(--grey)"></div><div class="ctl"><div><p class="lbl" id="l-side">Attend covertly to the</p><div class="seg" id="side" role="group" aria-labelledby="l-side"><button class="b" aria-pressed="false">Dark side</button><button class="b" aria-pressed="true">Bright side</button></div></div><div><p class="lbl" id="l-deg">Distance of the disks from the T</p><div class="seg" id="deg" role="group" aria-labelledby="l-deg"><button class="b" aria-pressed="true">1°</button><button class="b" aria-pressed="false">2°</button><button class="b" aria-pressed="false">3°</button><button class="b" aria-pressed="false">4°</button></div></div>
+<div class="row" style="flex-wrap:nowrap;gap:18px"><svg id="eye" viewBox="0 0 120 64" width="120" style="flex:none" role="img" aria-label="An eye looking straight ahead"><path d="M4 32Q60-18 116 32Q60 82 4 32Z" fill="#fff" stroke="#12242d" stroke-width="2.5"/><circle cx="60" cy="32" r="23" fill="#8a9aa2" stroke="#12242d" stroke-width="2"/><circle id="pup" cx="60" cy="32" r="8" fill="#0a0a0a" style="transition:r .7s ease"/></svg><p class="small"><strong>Gaze:</strong> center, always<br><strong>Pupil:</strong> <span id="pt"></span></p></div>
+<p class="st" id="t-window" role="status"></p></div></div>
+<div class="in txt"><section><h2>Question</h2><p>When attention is focused as narrowly as possible, how wide an area does it still cover?</p></section>
+<section><h2>Study</h2><p>People looked at the center and covertly attended to a T on the left or right, counting how often it turned upright. Bright disks surrounded one T and dark disks the other, at different distances. Trials in which the eyes moved were excluded.</p></section>
+<section><h2>Findings</h2><p>With disks 1° away, the pupil was smaller when people attended to the bright side. From 2° on there was no reliable difference. The window around the target is therefore at least 2° in diameter.</p><p>A 2026 paper, also based on the pupil, supports the idea that attention actively zooms rather than passively filters.</p></section></div>
+<div class="in refs"><h2>Papers</h2><p>Michl, M., Tkacz-Domb, S., Yeshurun, Y., &amp; Einhäuser, W. (2026). <a href="https://doi.org/10.1016/j.visres.2026.108887">Pupillometric evidence favors an active attentional zoom lens account over passive filtering</a>. Vision Research, 248, 108887.</p><p>Tkacz-Domb, S., &amp; Yeshurun, Y. (2018). <a href="https://doi.org/10.1038/s41598-018-30343-7">The size of the attentional window when measured by the pupillary response to light</a>. Scientific Reports, 8, 11878.</p><p class="small soft">The change in pupil size is exaggerated here so that it can be seen.</p><div class="row"><span></span><a class="b" href="#temporal-crowding">Next: Crowding in time</a></div></div>
+</article>
+
+<article class="view proj" id="temporal-crowding" hidden>
+<div class="in head"><a class="back" href="#projects">All projects</a><h1>Crowding in time</h1><p>An item is harder to identify when others appear before and after it in the same place.</p><p class="mt">Methods: behavioral experiments, error modeling</p></div>
+<div class="in lab"><div class="stage" id="s-crowd" style="background:var(--grey)"></div><div class="ctl"><div><p class="lbl" id="l-soa">Time between items (ms)</p><div class="seg" id="soa" role="group" aria-labelledby="l-soa"></div></div><button class="b" id="go-crowd">Start a trial</button><p class="st" id="t-crowd" role="status">Keep your eyes on the center. Three clock-like items will appear in one place to the left or right. Report the direction of the second.</p><div id="ans-crowd" hidden><label for="rot" class="lbl">Turn the hand</label><br><input type="range" id="rot" min="0" max="359" value="0"><br><button class="b" id="ok-crowd">Submit</button></div><div class="sw" id="sw2"></div></div></div>
+<div class="in txt"><section><h2>Question</h2><p>Crowding by nearby objects is well known. What happens when the neighbors are close in time instead?</p></section>
+<section><h2>Studies</h2><p>Across three papers, people reported the middle item of a short sequence shown away from fixation. We varied the time between items, cued the location in advance, and modelled the errors people made.</p></section>
+<section><h2>Findings</h2><p>Interference lasts far longer than ordinary masking, even with 475 ms between items. It makes encoding less precise and leads people to report a neighbor instead. Directing spatial attention to the location reduces it.</p></section></div>
+<div class="in refs"><h2>Papers</h2><p>Tkacz-Domb, S., &amp; Yeshurun, Y. (2021). <a href="https://doi.org/10.3758/s13423-021-01943-8">Temporal crowding is a unique phenomenon reflecting impaired target encoding over large temporal intervals</a>. Psychonomic Bulletin &amp; Review, 28(6), 1885–1893.</p><p>Tkacz-Domb, S., &amp; Yeshurun, Y. (2017). <a href="https://jov.arvojournals.org/article.aspx?articleid=2611262">Spatial attention alleviates temporal crowding, but neither temporal nor spatial uncertainty are necessary for the emergence of temporal crowding</a>. Journal of Vision, 17(3):9, 1–12.</p><p>Yeshurun, Y., Rashal, E., &amp; Tkacz-Domb, S. (2015). <a href="https://doi.org/10.1167/15.3.11">Temporal crowding and its interplay with spatial crowding</a>. Journal of Vision, 15(3):11, 1–16.</p><div class="row"><span></span><a class="b" href="#temporal-attention">Next: Attending to a moment</a></div></div>
+</article>
+
+<article class="view proj" id="temporal-attention" hidden>
+<div class="in head"><a class="back" href="#projects">All projects</a><h1>Attending to a moment</h1><p>Attention can be aimed at a point in time. It gets there quickly, and it leaves a cost behind.</p><p class="mt">Methods: behavioral experiments, group comparison</p></div>
+<div class="in lab"><div class="stage" id="s-time" style="background:var(--grey)"></div><div class="ctl"><div><p class="lbl" id="l-exp">The T is expected in frame</p><div class="seg" id="exp" role="group" aria-labelledby="l-exp"><button class="b" aria-pressed="true">4</button><button class="b" aria-pressed="false">5</button></div></div><p class="st" id="t-time" role="status"></p><p class="small soft">Letters appeared one after another in the same place, ten per second. They are laid out side by side here. Arrows show the direction of the effect, not its size.</p></div></div>
+<style>.spd{display:grid;gap:10px;margin:0}.spd div{position:relative;padding:7px 12px;color:#fff;background:var(--brand);font-weight:600;white-space:nowrap;font-size:15px;outline:1px solid var(--line)}</style>
+<div class="in txt"><section><h2>How fast?</h2><p>Voluntary attention to a moment improved performance within about 150 ms of the cue. For voluntary attention to a place, the usual estimate is about 300 ms.</p><div class="spd"><div style="width:50%">Time, 150 ms</div><div style="width:100%">Space, 300 ms</div></div></section>
+<section><h2>Study</h2><p>People judged the orientation of a T in a rapid stream of letters. In some groups the T usually appeared in one particular frame, so attention could be prepared for it. In a neutral group it was equally likely in any frame.</p></section>
+<section><h2>Findings</h2><p>Performance was better at the expected moment and slightly before it. Shortly afterwards it fell below the neutral level: attending to one moment suppresses those that follow.</p></section></div>
+<div class="in refs"><h2>Papers</h2><p>Tkacz-Domb, S., Yeshurun, Y., Lindeberg, T., &amp; Tsotsos, J. K. (2025). <a href="https://doi.org/10.1101/2025.04.28.651029">Attention to a point in time causes a suppressive wake for subsequent time points</a>. bioRxiv.</p><p>Yeshurun, Y., &amp; Tkacz-Domb, S. (2021). <a href="https://doi.org/10.1016/j.cognition.2020.104506">The time-course of endogenous temporal attention: Super fast voluntary allocation of attention</a>. Cognition, 206, 104506.</p><div class="row"><span></span><a class="b" href="#visual-search">Next: Visual search across adulthood</a></div></div>
+</article>
+<div class="view" id="publications" hidden>
+<style>
+.pubs{list-style:none;margin:0 auto clamp(40px,5vw,60px);padding:0}.pubs li{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:4px 24px;align-items:start;padding-block:22px;border-top:1px solid var(--line)}
+.pubs h3 a{text-decoration-color:transparent}.pubs h3 a:hover{text-decoration-color:var(--red)}.pubs p{margin:4px 0 0}.pubs .y{font-weight:600;font-size:19px}
+@media(max-width:700px){.pubs li{grid-template-columns:1fr}.pubs .b{justify-self:start;margin-top:8px}}
+</style>
+<div class="in head"><h1>Publications</h1><p>Also on <a href="https://scholar.google.com/citations?user=Vqqm0KoAAAAJ&hl=en">Google Scholar</a>.</p></div>
+<div class="in"><h2 style="margin:10px 0 18px">Articles and preprints</h2></div><ol class="in pubs" id="pubs"></ol>
+<div class="in"><h2 style="margin:10px 0 18px">Recent conference presentations</h2><p>All talks and posters are listed in the <a href="#cv">CV</a>.</p></div><ol class="in pubs" id="conf"></ol>
+</div>
+<div class="view" id="cv" hidden>
+<style>
+#cv .head{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end}#cv .head h1{margin:0}
+.cvs{display:grid;gap:clamp(40px,5vw,68px);padding-bottom:clamp(56px,8vw,100px)}
+.cvs section{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px 40px}.cvs h2{font-size:22px}.cvs section>p{margin:0}summary{cursor:pointer;min-height:44px;margin-top:14px;padding-top:10px;font-weight:600;text-decoration:underline var(--red);text-underline-offset:5px}details dl{margin-top:14px!important}
+.cvs section{border-top:1px solid var(--line);padding-top:24px}.cvs dl{margin:0;display:grid;gap:18px}.cvs dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:2px 24px}
+dt{color:var(--soft)}dd{margin:0}dd b{display:block;font-weight:600}
+@media(max-width:760px){.cvs section,.cvs dl div{grid-template-columns:1fr}}
+</style>
+<div class="in head"><h1>Curriculum vitae</h1><a class="b" href="#publications">Publications</a></div>
+<div class="in cvs">
+<section><h2>Professional experience</h2><dl>
+<div><dt>2026–present</dt><dd><b>Instructor, The George Washington University</b>Department of Psychological and Brain Sciences</dd></div>
+<div><dt>2026–present</dt><dd><b>Independent Research Consultant</b>Healthcare surveys</dd></div>
+<div><dt>2022–2026</dt><dd><b>Postdoctoral Fellow, The George Washington University</b>Department of Psychological and Brain Sciences. Mentors: Sarah Shomstein, Dwight J. Kravitz and Stephen R. Mitroff</dd></div>
+<div><dt>2023–2024</dt><dd><b>Organizer, Weekly Vision Seminar</b>The George Washington University</dd></div>
+<div><dt>2019–2022</dt><dd><b>Postdoctoral Fellow, York University</b>The Active and Attentive Vision Lab. Mentor: John K. Tsotsos</dd></div>
+<div><dt>2011–2019</dt><dd><b>Research Assistant, University of Haifa</b>Institute of Information Processing and Decision Making</dd></div></dl></section>
+<section><h2>Education</h2><dl>
+<div><dt>2019</dt><dd><b>PhD in Cognitive Psychology, University of Haifa</b>Attentional modulation of the pupil response to light. Advisor: Yaffa Yeshurun</dd></div>
+<div><dt>2014</dt><dd><b>MA in Cognitive Psychology, magna cum laude, University of Haifa</b>The interplay between spatial and temporal crowding and the effects of precueing the target location on temporal crowding. Advisor: Yaffa Yeshurun</dd></div>
+<div><dt>2009</dt><dd><b>BA in Psychology and Sociology, Academic College of Tel Aviv-Yafo</b>Behavioral Science</dd></div></dl></section>
+<section><h2>Teaching</h2><dl>
+<div><dt>Spring 2027</dt><dd><b>Adult Development and Aging</b></dd></div>
+<div><dt>2026</dt><dd><b>Multiple Regression (graduate)</b></dd></div>
+<div><dt>2026</dt><dd><b>Cognitive Aging (undergraduate seminar)</b></dd></div>
+<div><dt>2012–2013</dt><dd><b>Teaching Assistant, Sensation and Perception</b></dd></div></dl></section>
+<section><h2>Tools</h2><p>R, Python, MATLAB, SPSS, Data Desk, Excel, JavaScript, PsychoPy, Labvanced, EyeLink, AWS, OSF, GitHub, SQL (basic)</p></section>
+<section><h2>Awards</h2><dl>
+<div><dt>2020–2022</dt><dd><b>Postdoctoral Fellowship for Outstanding Women</b></dd></div>
+<div><dt>2017</dt><dd><b>Outstanding Doctoral Student Award</b></dd></div>
+<div><dt>2015</dt><dd><b>Outstanding Master’s Thesis Citation</b></dd></div>
+<div><dt>2014–2017</dt><dd><b>Advanced Studies Excellence Scholarship</b></dd></div>
+<div><dt>2012–2013</dt><dd><b>Scholarship for Teaching Assistance</b></dd></div>
+<div><dt>2009</dt><dd><b>Outstanding Student Award</b></dd></div></dl></section>
+<section><h2>Invited talks</h2><dl>
+<div><dt>2024</dt><dd><b>The George Washington University</b>Departmental Colloquium</dd></div>
+<div><dt>2023</dt><dd><b>The George Washington University</b>Postdoc Appreciation Day</dd></div>
+<div><dt>2020</dt><dd><b>York University</b>Fundamentals of Neuroscience course</dd></div>
+<div><dt>2019</dt><dd><b>Chemnitz University of Technology</b>Joint lab meeting</dd></div>
+<div><dt>2018</dt><dd><b>University of Haifa</b>Workshop on intelligent user interfaces</dd></div>
+<div><dt>2015</dt><dd><b>University of Haifa</b>Max Wertheimer Minerva Center meeting</dd></div></dl></section>
+<section><h2>Conference talks</h2><dl>
+<div><dt>2024</dt><dd><b>Greater interference between ongoing perception and working memory across the lifespan for both high- and low-level visual features</b>Tkacz-Domb, S., Shomstein, S., &amp; Kravitz, D. J. Psychonomic Society, New York City</dd></div>
+<div><dt>2019</dt><dd><b>How does the size of the attentional window vary with eccentricity?</b>Tkacz-Domb, S., &amp; Yeshurun, Y. ISCOP, Akko</dd></div>
+<div><dt>2018</dt><dd><b>Is temporal crowding merely long-lasting masking?</b>Yeshurun, Y., &amp; Tkacz-Domb, S. ECVP, Trieste</dd></div>
+<div><dt>2017</dt><dd><b>The size of the attentional window when measured by the pupillary response to light</b>Tkacz-Domb, S., &amp; Yeshurun, Y. ECVP, Berlin</dd></div>
+<div><dt>2017</dt><dd><b>Paying attention to time is faster than paying attention to space</b>Yeshurun, Y., &amp; Tkacz-Domb, S. APCV, Tainan</dd></div>
+<div><dt>2016</dt><dd><b>Super-fast endogenous allocation of temporal attention</b>Yeshurun, Y., &amp; Tkacz-Domb, S. ECVP, Barcelona</dd></div>
+<div><dt>2016</dt><dd><b>Temporal crowding and the effects of spatial attention</b>Tkacz-Domb, S., Rashal, E., &amp; Yeshurun, Y. ISCOP, Akko</dd></div>
+<div><dt>2015</dt><dd><b>Temporal crowding and the effects of spatial attention</b>Yeshurun, Y., Tkacz-Domb, S., &amp; Rashal, E. ECVP, Liverpool</dd></div></dl></section>
+<section><h2>Posters</h2><div><dl>
+<div><dt>2026</dt><dd><b>Examining age-related differences in visual search behavior using cursor trajectories</b>Tkacz-Domb, S., Oie, K. S., Kravitz, D. J., &amp; Mitroff, S. R. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2024</dt><dd><b>The strength of visual working memory representation deteriorates with age</b>Tkacz-Domb, S., Shomstein, S., &amp; Kravitz, D. J. Society for Neuroscience, Chicago</dd></div>
+<div><dt>2024</dt><dd><b>The influence of visual perception on working memory throughout the adult lifespan</b>Tkacz-Domb, S., Shomstein, S., &amp; Kravitz, D. J. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2023</dt><dd><b>The strength of visual working memory degrades with age</b>Tkacz-Domb, S., Shomstein, S., &amp; Kravitz, D. J. OPAM, San Francisco</dd></div></dl><details><summary>Show 14 earlier posters</summary><dl>
+<div><dt>2022</dt><dd><b>Does attention to a point in time lead to temporal surround suppression?</b>Tkacz-Domb, S., Yeshurun, Y., &amp; Tsotsos, J. K. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2021</dt><dd><b>Does attending to a time point result in temporal suppression at other time points?</b>Tkacz-Domb, S., Yeshurun, Y., &amp; Tsotsos, J. K. ECVP, online</dd></div>
+<div><dt>2020</dt><dd><b>Pupillometric measurements reveal the characteristics of the attentional window</b>Tkacz-Domb, S., Einhäuser, W., &amp; Yeshurun, Y. VSS, online</dd></div>
+<div><dt>2018</dt><dd><b>The nature of the impairment brought about by temporal crowding</b>Yeshurun, Y., &amp; Tkacz-Domb, S. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2018</dt><dd><b>The minimal size of the attentional window is larger when measured via the pupillary light response</b>Tkacz-Domb, S., &amp; Yeshurun, Y. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2018</dt><dd><b>Does the size of the attentional window scale with eccentricity?</b>Tkacz-Domb, S., &amp; Yeshurun, Y. ISCOP, Akko</dd></div>
+<div><dt>2017</dt><dd><b>Crowding in the time domain</b>Yeshurun, Y., &amp; Tkacz-Domb, S. ECVP, Berlin</dd></div>
+<div><dt>2017</dt><dd><b>The size of the attentional window when measured by the pupillary response to light</b>Tkacz-Domb, S., &amp; Yeshurun, Y. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2017</dt><dd><b>The size of the attentional window when measured by the pupillary response to light</b>Tkacz-Domb, S., &amp; Yeshurun, Y. ISCOP, Akko</dd></div>
+<div><dt>2016</dt><dd><b>Super-fast endogenous allocation of temporal attention</b>Yeshurun, Y., &amp; Tkacz-Domb, S. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2015</dt><dd><b>The effects of precuing the target location on temporal crowding</b>Tkacz-Domb, S., &amp; Yeshurun, Y. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2015</dt><dd><b>The effects of precuing the target location on temporal crowding</b>Tkacz-Domb, S., &amp; Yeshurun, Y. ISCOP, Akko</dd></div>
+<div><dt>2014</dt><dd><b>Spatial and temporal crowding with normal observers</b>Tkacz-Domb, S., Rashal, E., &amp; Yeshurun, Y. VSS, St. Petersburg, FL</dd></div>
+<div><dt>2014</dt><dd><b>Spatial and temporal crowding with normal observers</b>Tkacz-Domb, S., Rashal, E., &amp; Yeshurun, Y. ISCOP, Akko</dd></div></dl></details></div></section>
+</div>
+</div>
+</main>
+<style>footer{background:var(--brand);color:#fff;padding-block:40px}footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}footer p{margin:0}</style>
+<footer><div class="in"><p style="max-width:52ch"><strong style="font-size:21px">Have a question about human behavior?</strong><br>I am open to collaborations and consulting, in vision science and well beyond it.<br><a href="mailto:shira.tkaczdomb@email.gwu.edu">shira.tkaczdomb@email.gwu.edu</a></p><div class="row"><a class="b on" href="https://scholar.google.com/citations?user=Vqqm0KoAAAAJ&hl=en">Google Scholar</a><a class="b on" href="https://www.linkedin.com/in/shira-tkacz-domb/">LinkedIn</a></div></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)'),RED='#e5341d';
+const wait=ms=>new Promise(r=>setTimeout(r,ms)),rand=n=>Math.floor(Math.random()*n),shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const svg=(w,h,s,x='')=>`<svg viewBox="0 0 ${w} ${h}" ${x}>${s}</svg>`;
+const seg=(id,fn)=>$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;[...$(id).children].forEach(x=>x.setAttribute('aria-pressed',x===b));fn([...$(id).children].indexOf(b))};
+let run=0; /* leaving a page cancels a trial in progress */
+
+/* ===== displays ===== */
+/* T and L from the search study: offset 0 is an L, 6 is almost a T, 7 is the T */
+const TL=(x,y,off,rot,s=1)=>{const sx=15.5-off*2.21;return`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M-24-34h48v17h-48zM${sx-8.5}-14h17v48h-17z" fill="#000"/></g>`};
+
+function drawWindow(bright,deg,labels){
+  const S=30,cx=400,cy=250,ex=6.75*S,sq=S,at=bright?1:-1,disk=(sx,fill)=>[-1,1].map(v=>{const r=(deg+.5)*S,q=(deg+1)*S,X=cx+sx*ex;return`<circle cx="${X}" cy="${cy+v*r}" r="${S/2}" fill="${fill}"/><circle cx="${X+sx*q*.86}" cy="${cy+v*q*.5}" r="${S/2}" fill="${fill}"/>`}).join('');
+  const box=(sx,rot)=>{const X=cx+sx*ex;return`<rect x="${X-sq}" y="${cy-sq}" width="${2*sq}" height="${2*sq}" fill="#858585" stroke="${RED}" stroke-width="3"/><path d="M-13-13h26v6h-26zM-3-13h6v26h-6z" fill="#333" transform="translate(${X} ${cy}) rotate(${rot})"/>`};
+  return svg(800,500,disk(-1,'#000')+disk(1,'#fff')+box(-1,90)+box(1,0)
+   +`<rect x="${cx-22}" y="${cy-22}" width="44" height="44" fill="none" stroke="${RED}" stroke-width="3"/><path d="M-14-4h14v-9l15 13-15 13v-9h-14z" fill="${RED}" transform="translate(${cx} ${cy}) scale(${at} 1)"/>`
+   +(labels?`<g style="transform:translateX(${at*ex}px);transition:transform .6s cubic-bezier(.4,0,.1,1)" id="att"><circle cx="${cx}" cy="${cy}" r="${1.5*S+6}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 7"/></g><g class="lbs" font-family="Instrument Sans,sans-serif" font-weight="600" fill="#fff" text-anchor="middle"><text class="lb" font-size="20" x="${cx}" y="${cy+56}">Eyes stay</text><text class="lb" font-size="20" x="${cx}" y="${cy+86}">here</text></g>`:''))}
+
+const face=(x,v)=>{const h=v?'#3b3b3b':'#6a6a6a',sk=v?'#c9c9c9':'#d8d8d8',l='#4a4a4a';return`<g transform="translate(${x} 250)">
+<path d="M-34 92v52h68V92z" fill="#b5b5b5"/><ellipse cx="-83" cy="2" rx="12" ry="22" fill="#b9b9b9"/><ellipse cx="83" cy="2" rx="12" ry="22" fill="#b9b9b9"/>
+<path d="${v?'M-82-30C-82-110 82-110 82-30C84 40 58 118 0 122C-58 118-84 40-82-30Z':'M-80-34C-80-112 80-112 80-34C82 30 66 90 34 112Q0 128-34 112C-66 90-82 30-80-34Z'}" fill="${sk}"/>
+<path d="${v?'M-88-6C-104-150 104-150 88-6C84-40 70-66 40-72C0-60-40-66-62-74C-76-56-84-36-88-6Z':'M-86-14C-96-138 96-138 86-14C80-46 66-74 0-76C-66-74-80-46-86-14Z'}" fill="${h}"/>
+<g fill="none" stroke="${l}" stroke-linecap="round" stroke-width="5"><path d="${v?'M-56-34q18-12 38-2M18-36q20-10 38 2':'M-54-30q18-9 36-3M18-33q18-6 36 3'}" stroke="${h}" stroke-width="7"/><path d="${v?'M-4-6Q-8 28-14 36Q0 46 14 36':'M-3-6Q-6 24-18 34Q0 44 18 34'}" stroke-width="3.5"/><path d="${v?'M-28 72Q0 80 28 70':'M-24 70Q0 76 24 70'}"/></g>
+${[-36,36].map(e=>`<path d="M${e-18}-10q18-15 36 0q-18 11-36 0z" fill="#fff"/><circle cx="${e}" cy="-11" r="7" fill="#222"/><path d="M${e-19}-10q19-16 38 0" fill="none" stroke="${l}" stroke-width="3"/>`).join('')}</g>`};
+const maskG=x=>`<g transform="translate(${x} 250)"><path d="M-74 26L-86-2M74 26L86-2" stroke="#8d9aa0" stroke-width="4"/><path d="M-76 24Q-36 20 0 8Q36 20 76 24Q80 92 42 122Q0 142-42 122Q-80 92-76 24Z" fill="#54636b"/><path d="M-72 58Q0 46 72 58M-62 88Q0 80 62 88" stroke="#6f7f88" stroke-width="3" fill="none"/></g>`;
+const drawFaces=(eyes,m)=>svg(800,500,[255,545].map((x,i)=>face(x,i)+(m?maskG(x):'')+`<rect x="${x-78}" y="${eyes?205:294}" width="156" height="58" fill="none" stroke="${RED}" stroke-width="4"/>`).join('')+`<path d="M400 236v28M386 250h28" stroke="#000" stroke-width="5"/>`);
+
+const oc=h=>`oklch(75% .125 ${h})`;
+const plus=`<path d="M400 236v28M386 250h28" stroke="#fff" stroke-width="5"/>`;
+const wheel=Array.from({length:120},(_,i)=>{const a=i*3*Math.PI/180,b=(i*3+3.6)*Math.PI/180,p=(r,t)=>`${(400+r*Math.cos(t)).toFixed(1)} ${(250+r*Math.sin(t)).toFixed(1)}`;return`<path d="M${p(170,a)}A170 170 0 0 1 ${p(170,b)}L${p(205,b)}A205 205 0 0 0 ${p(205,a)}Z" fill="${oc(i*3+1.5)}"/>`}).join('');
+const drawWheel=(h,marks='')=>svg(800,500,wheel+(h===null?plus:`<circle cx="400" cy="250" r="105" fill="${oc(h)}"/>`)+marks);
+
+const hand=(x,y,a,c='#000',r=40)=>`<g transform="translate(${x} ${y})"><circle r="${r}" fill="none" stroke="${c}" stroke-width="4"/><path d="M0 0V${-r}" stroke="${c}" stroke-width="5" transform="rotate(${a})"/></g>`;
+const fixn=`<circle cx="400" cy="250" r="7" fill="#fff"/>`;
+
+const LET='HFLETJCUPR'.split('');
+const drawTime=k=>{const w=80,x0=40;let s='';for(let i=1;i<=9;i++){const x=x0+(i-1)*w+w/2,on=i===k,up=i===k||i===k-1,dn=i>=6&&i<=k+3;
+  s+=`<rect x="${x-34}" y="200" width="68" height="84" fill="${on?'#fff':'#6c6c6c'}"/><text x="${x}" y="256" font-size="40" font-weight="600" text-anchor="middle" fill="${on?'#000':'#dcdcdc'}" transform="rotate(${[90,-20,140,35,200,-75,60,-130,15][i-1]} ${x} 242)">${on?'T':LET[i]}</text>`;
+  if(up)s+=`<path d="M${x} 118l22 30h-13v34h-18v-34h-13z" fill="#fff"/>`;if(dn)s+=`<path d="M${x} 366l22-30h-13v-34h-18v34h-13z" fill="#000"/>`}
+  return svg(800,500,s+`<g font-family="Instrument Sans,sans-serif" font-weight="600" font-size="22"><text class="lb" x="${x0+(k-1.5)*w+w/2}" y="94" fill="#fff" text-anchor="middle">Better than neutral</text><text class="lb" x="${x0+((6+k+3)/2-1)*w+w/2}" y="406" fill="#000" text-anchor="middle">Worse than neutral</text></g>`)};
+
+const thumbSearch=()=>svg(800,500,[[90,90,0,90],[250,70,3,0],[410,110,6,270],[570,70,1,180],[710,120,4,90],[130,250,5,180],[300,230,2,270],[470,260,7,0],[640,240,0,0],[80,410,2,0],[230,390,6,180],[390,420,0,90],[550,400,4,270],[700,410,3,180]].map(a=>TL(a[0],a[1],a[2],a[3],.8)).join(''));
+
+
+/* ===== project list ===== */
+const P=[['visual-search','s-search','Visual search across adulthood','What a cursor path reveals about search and age.',thumbSearch,'Online study, cursor tracking'],
+['working-memory','s-memory','Perception and working memory','How what we see alters what we remember.',()=>drawWheel(200),'Behavioral experiments, analysis of response errors'],
+['faces','s-faces','Gaze habits and face recognition','Where you tend to look matters when a mask is on.',()=>drawFaces(true,true),'Eye tracking, signal detection'],
+['attentional-window','s-window','The size of the attentional window','Covert attention, measured through the pupil.',()=>drawWindow(true,1,false),'Pupillometry, eye tracking'],
+['temporal-crowding','s-crowd','Crowding in time','When items are too close in time to be told apart.',()=>svg(800,500,`<g opacity=".28">${hand(205,250,310,'#000',74)}</g>${hand(400,250,70,'#000',74)}<g opacity=".28">${hand(595,250,190,'#000',74)}</g>`),'Behavioral experiments, error modeling'],
+['temporal-attention','s-time','Attending to a moment','The speed, and the cost, of attention in time.',()=>drawTime(4),'Behavioral experiments, group comparison']];
+const card=p=>`<a class="card" href="#${p[0]}"><span class="disp" aria-hidden="true" style="background:${{'s-memory':'#000','s-window':'#7f7f7f','s-crowd':'#7f7f7f','s-time':'#7f7f7f'}[p[1]]||'#fff'}">${p[4]()}</span><span style="display:block"><h3>${p[2]}</h3><p>${p[3]}</p><p class="m">${p[5]}</p></span></a>`;
+$('all').innerHTML=P.map(card).join('');$('recent').innerHTML=P.slice(0,3).map(card).join('');
+
+/* ===== moving between pages: the display on the card grows into the project page ===== */
+const views=[...document.querySelectorAll('.view')];let cur='about',from=null;
+addEventListener('click',e=>{const c=e.target.closest('.card');from=c?c.querySelector('.disp'):null},true);
+function swap(n){cur=n;run++;resetAll();views.forEach(v=>v.hidden=v.id!==n);const top=P.some(p=>p[0]===n)?'projects':n;
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+top?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo({top:0,behavior:'instant'})}
+function route(first){const n=views.some(v=>'#'+v.id===location.hash)?location.hash.slice(1):'about';if(n===cur&&!first)return;
+  const p=P.find(p=>p[0]===n),th=from;from=null;
+  if(first||still.matches||!document.startViewTransition)return swap(n);
+  if(th&&p)th.style.viewTransitionName='stage';
+  const t=document.startViewTransition(()=>{if(th)th.style.viewTransitionName='';swap(n);if(th&&p)$(p[1]).style.viewTransitionName='stage'});
+  t.finished.finally(()=>{if(p)$(p[1]).style.viewTransitionName=''})}
+addEventListener('hashchange',()=>route(false));
+
+/* ===== attentional window ===== */
+let bright=true,deg=1;
+const winUpd=(redraw)=>{if(redraw||!$('s-window').firstChild)$('s-window').innerHTML=drawWindow(bright,deg,true);
+  else{$('att').style.transform=`translateX(${(bright?1:-1)*202.5}px)`;$('s-window').querySelector(`path[fill="${RED}"]`).setAttribute('transform',`translate(400 250) scale(${bright?1:-1} 1)`)}
+  const near=deg===1;$('pup').setAttribute('r',near?(bright?6:12):9);$('pup').style.r=near?(bright?6:12):9;$('pt').textContent=near?(bright?'narrower':'wider'):'no difference';
+  $('t-window').textContent=near?`The dashed circle marks covert attention. It is on the ${bright?'bright':'dark'} side, so the pupil becomes slightly ${bright?'narrower':'wider'}, although the eyes have not moved.`:`At ${deg}° the disks fall outside the attended area. The pupil is the same for the bright and the dark side.`};
+seg('side',i=>{bright=i===1;winUpd()});seg('deg',i=>{deg=i+1;winUpd(true)});
+
+/* ===== faces ===== */
+let eyes=true,mk=true;
+const faceUpd=()=>{$('s-faces').innerHTML=drawFaces(eyes,mk);$('t-faces').textContent=eyes?(mk?'With a cue to the eyes, the mask no longer had a reliable cost on average. People who prefer the lower face benefited less.':'Without a mask, people who prefer the lower face gained the most from a cue to the eyes.'):(mk?'Attention is drawn to a covered region. Here performance was clearly worse than without a mask.':'With the mouth visible, performance was better than with a mask, whatever the gaze habit.')};
+seg('cue',i=>{eyes=i===0;faceUpd()});seg('mask',i=>{mk=i===1;faceUpd()});
+
+/* ===== temporal attention ===== */
+let ex=4;const timeUpd=()=>{$('s-time').innerHTML=drawTime(ex);$('t-time').textContent=`Attention is prepared for frame ${ex}. A T is reported better there and just before. From frame 6 it is reported worse than when no moment is expected.`};
+seg('exp',i=>{ex=i+4;timeUpd()});
+
+/* ===== visual search trial ===== */
+let S=null,seen=0;const sBox=$('s-search');
+function searchIdle(msg){S=null;$('noT').disabled=true;sBox.style.touchAction='';const n=sBox.clientWidth&&sBox.clientWidth<560,W=n?400:800;
+  sBox.innerHTML=svg(W,500,`<circle id="dot" cx="${W/2}" cy="250" r="44" fill="transparent" style="cursor:pointer"/><circle cx="${W/2}" cy="250" r="9" fill="${RED}" pointer-events="none"/>`);
+  const d=$('dot');d.onpointerenter=d.onclick=()=>{if(!S)searchGo(W)};if(msg)$('t-search').textContent=msg}
+function searchGo(W){const cols=W===400?4:6,rows=W===400?4:4,n=W===400?12:18,has=seen++===0||Math.random()<.5,cells=[];
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){const x=(c+.5)*W/cols+(Math.random()-.5)*(W/cols-58),y=(r+.5)*500/rows+(Math.random()-.5)*56;if(Math.hypot(x-W/2,y-250)>50)cells.push([x,y])}
+  const pick=shuffle(cells).slice(0,n),items=pick.map((p,i)=>({x:p[0],y:p[1],t:has&&i===0,o:has&&i===0?7:rand(7),r:rand(4)*90}));
+  S={W,items,has,t0:performance.now(),path:[],last:null,in:null,dwell:0,entries:0};$('noT').disabled=false;sBox.style.touchAction='none';
+  sBox.innerHTML=svg(W,500,items.map(i=>TL(i.x,i.y,i.o,i.r,.56)).join(''),'style="cursor:default"');$('t-search').textContent='Searching…'}
+const loc=e=>{const r=sBox.getBoundingClientRect();return[(e.clientX-r.x)/r.width*S.W,(e.clientY-r.y)/r.height*500]};
+sBox.addEventListener('pointermove',e=>{if(!S||S.done)return;const now=performance.now(),[x,y]=loc(e);S.path.push([x,y]);const hit=S.items.find(i=>Math.hypot(i.x-x,i.y-y)<28)||null;
+  if(S.in&&!S.in.t&&S.last)S.dwell+=now-S.last;if(hit&&hit.t&&S.in!==hit)S.entries++;S.in=hit;S.last=now});
+sBox.addEventListener('click',e=>{if(!S||S.done||performance.now()-S.t0<250)return;const[x,y]=loc(e),h=S.items.find(i=>Math.hypot(i.x-x,i.y-y)<32);if(!h)return;searchEnd(h.t?'Found it.':'That was an L.',true)});
+$('noT').onclick=()=>searchEnd(S.has?'There was a T, now marked.':'Correct, there was no T.',false);
+function searchEnd(msg){const s=S;s.done=true;$('noT').disabled=true;sBox.style.touchAction='';const T=s.items.find(i=>i.t),p=s.path,sec=((performance.now()-s.t0)/1000).toFixed(1),g=sBox.firstChild;
+  g.insertAdjacentHTML('beforeend',(T?`<circle cx="${T.x}" cy="${T.y}" r="33" fill="none" stroke="${RED}" stroke-width="4"/>`:'')+(p.length>4?`<polyline points="${p.map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join(' ')}" fill="none" stroke="#1177a8" stroke-width="3" stroke-linejoin="round"/>`:''));
+  $('t-search').innerHTML=`<strong>${msg}</strong> ${p.length>4?'The blue line is your cursor path.':''}<dl class="meas" style="margin:14px 0"><dd>${sec} s</dd><dt>search time</dt><dd>${(s.dwell/1000).toFixed(1)} s</dd><dt>on the Ls</dt>${s.has?`<dd>${Math.max(0,s.entries-1)}</dd><dt>returns to the T</dt>`:''}</dl><button class="b" id="again">Another trial</button>`;
+  $('again').onclick=()=>searchIdle('Move the cursor onto the dot, or tap it, to begin.')}
+
+/* ===== working memory trial ===== */
+const sims=[15,35,55,75];let sim=0,M=null;const mBox=$('s-memory');
+$('sim').innerHTML=sims.map((s,i)=>`<button class="b" aria-pressed="${!i}">${s}°</button>`).join('');seg('sim',i=>sim=i);
+const memIdle=()=>{M=null;mBox.innerHTML=svg(800,500,plus);mBox.style.cursor='';mBox.removeAttribute('tabindex');mBox.removeAttribute('role');mBox.removeAttribute('aria-label');$('sw').innerHTML='';$('go-memory').disabled=false;$('t-memory').textContent='Remember a color, watch the letters, then pick the color you remember on the wheel.'};
+$('go-memory').onclick=async()=>{const me=++run,t=$('t-memory'),h=rand(360),sg=Math.random()<.5?1:-1,d=(h+sg*sims[sim]+360)%360,ok=()=>me===run;$('go-memory').disabled=true;$('sw').innerHTML='';M=null;
+  mBox.innerHTML=svg(800,500,plus);t.textContent='Get ready.';await wait(900);if(!ok())return;
+  mBox.innerHTML=svg(800,500,`<circle cx="400" cy="250" r="105" fill="${oc(h)}"/>`);t.textContent='Remember this color.';await wait(500);if(!ok())return;
+  mBox.innerHTML=svg(800,500,plus);await wait(1000);if(!ok())return;t.textContent='Watch for a white letter.';
+  const L=shuffle('DSFKRNHVAE'.split('')).slice(0,8),w=1+rand(6);for(let i=0;i<8;i++){mBox.innerHTML=svg(800,500,`<circle cx="400" cy="250" r="105" fill="${oc(d)}"/><circle cx="400" cy="250" r="54" fill="#8c8c8c"/><text x="400" y="274" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-weight="700" font-size="68" fill="${i===w?'#fff':'#000'}">${L[i]}</text>`);await wait(200);if(!ok())return}
+  mBox.innerHTML=svg(800,500,plus);await wait(1000);if(!ok())return;M={h,d,sg,a:null};mBox.innerHTML=drawWheel(null);mBox.style.cursor='crosshair';mBox.tabIndex=0;mBox.setAttribute('role','application');mBox.setAttribute('aria-label','Color wheel. Use the left and right arrow keys, then Enter.');t.textContent='Which color did you see first? Click it on the wheel.'};
+const ang=e=>{const r=mBox.getBoundingClientRect();return(Math.atan2(e.clientY-r.y-r.height/2,e.clientX-r.x-r.width/2)*180/Math.PI+360)%360};
+const memShow=a=>{M.a=a;const c=mBox.querySelector('.pv');if(c)c.setAttribute('fill',oc(a));else{mBox.innerHTML=drawWheel(null);mBox.firstChild.insertAdjacentHTML('beforeend',`<circle class="pv" cx="400" cy="250" r="105" fill="${oc(a)}"/>`)}};
+const memEnd=()=>{const{h,d,sg,a}=M;let er=((a-h+540)%360)-180;const n=Math.round(Math.abs(er));M=null;mBox.style.cursor='';mBox.removeAttribute('tabindex');mBox.removeAttribute('role');
+  $('t-memory').textContent=n<=3?'Almost exactly right.':`You were ${n}° off, ${er*sg>0?'toward':'away from'} the color in the stream. One trial says little; the study averaged over many.`;
+  $('sw').innerHTML=[['Original',h],['In the stream',d],['Your answer',a]].map(x=>`<div><i style="background:${oc(x[1])}"></i>${x[0]}</div>`).join('');$('go-memory').disabled=false;$('go-memory').textContent='Another trial'};
+mBox.addEventListener('pointermove',e=>{if(M)memShow(ang(e))});mBox.addEventListener('click',e=>{if(M){memShow(ang(e));memEnd()}});
+mBox.addEventListener('keydown',e=>{if(!M)return;const k={ArrowLeft:-4,ArrowRight:4}[e.key];if(k){e.preventDefault();memShow(((M.a??0)+k+360)%360)}else if(e.key==='Enter'&&M.a!==null)memEnd()});
+
+/* ===== temporal crowding trial ===== */
+const soas=[175,225,275,375,475];let soa=0,C=null;const cBox=$('s-crowd');
+$('soa').innerHTML=soas.map((s,i)=>`<button class="b" aria-pressed="${!i}">${s}</button>`).join('');seg('soa',i=>soa=i);
+const crIdle=()=>{C=null;cBox.innerHTML=svg(800,500,fixn);$('ans-crowd').hidden=true;$('sw2').innerHTML='';$('go-crowd').disabled=false};
+$('go-crowd').onclick=async()=>{const me=++run,ok=()=>me===run,x=Math.random()<.5?130:670,s=soas[soa],q=[rand(360)];while(q.length<3){const a=rand(360);if(Math.abs(((a-q[q.length-1]+540)%360)-180)>25)q.push(a)}
+  $('go-crowd').disabled=true;$('sw2').innerHTML='';$('ans-crowd').hidden=true;cBox.innerHTML=svg(800,500,fixn);$('t-crowd').textContent='Eyes on the center.';await wait(1000);
+  for(const a of q){if(!ok())return;cBox.innerHTML=svg(800,500,fixn+hand(x,250,a));await wait(75);if(!ok())return;cBox.innerHTML=svg(800,500,fixn);await wait(s-75)}
+  await wait(Math.max(0,500-(s-75)));if(!ok())return;C={q};$('rot').value=0;$('ans-crowd').hidden=false;turn(0);$('t-crowd').textContent='Turn the hand to match the second item. You can drag it or use the slider.'};
+const turn=a=>cBox.innerHTML=svg(800,500,hand(400,250,a,'#000',84));$('rot').oninput=e=>{if(C)turn(+e.target.value)};
+const drag=e=>{if(!C||e.type==='pointermove'&&!e.buttons)return;const r=cBox.getBoundingClientRect(),a=Math.round(Math.atan2(e.clientX-r.x-r.width/2,-(e.clientY-r.y-r.height/2))*180/Math.PI+360)%360;$('rot').value=a;turn(a)};
+cBox.addEventListener('pointerdown',drag);cBox.addEventListener('pointermove',drag);cBox.style.touchAction='pan-y';
+$('ok-crowd').onclick=()=>{if(!C)return;const a=+$('rot').value,df=b=>Math.abs(((a-b+540)%360)-180),[p,t,n]=C.q,near=df(p)<df(t)&&df(p)<=df(n)&&df(p)<25?'before':df(n)<df(t)&&df(n)<25?'after':'';C=null;$('ans-crowd').hidden=true;cBox.innerHTML=svg(800,500,fixn);
+  $('t-crowd').textContent=`You were ${Math.round(df(t))}° off.${near?` Your answer matches the item ${near} the target, which is a typical crowding error.`:''}`;
+  $('sw2').innerHTML=[['Before',p],['Target',t],['After',n],['Your answer',a]].map(q=>`<div><svg viewBox="0 0 50 50"><g color="var(--ink)">${hand(25,25,q[1],'currentColor',21)}</g></svg>${q[0]}</div>`).join('');$('go-crowd').disabled=false;$('go-crowd').textContent='Another trial'};
+
+function resetAll(){searchIdle();memIdle();crIdle();$('t-search').textContent='Move the cursor onto the dot, or tap it, to begin.';requestAnimationFrame(()=>{if(cur==='visual-search'&&!S)searchIdle()})}
+
+/* ===== publications: one line per item ===== */
+const papers=[
+[2026,'Pupillometric evidence favors an active attentional zoom lens account over passive filtering','Michl, M., Tkacz-Domb, S., Yeshurun, Y., & Einhäuser, W.','Vision Research, 248, 108887','https://doi.org/10.1016/j.visres.2026.108887'],
+[2026,'Individual gaze preferences and attentional cues interact in masked and unmasked face recognition','Tkacz-Domb, S., Freud, E., & Shomstein, S.','Attention, Perception, & Psychophysics, 88(4), 97','https://doi.org/10.3758/s13414-026-03245-4'],
+[2025,'Attention to a point in time causes a suppressive wake for subsequent time points','Tkacz-Domb, S., Yeshurun, Y., Lindeberg, T., & Tsotsos, J. K.','bioRxiv (preprint)','https://doi.org/10.1101/2025.04.28.651029'],
+[2021,'Temporal crowding is a unique phenomenon reflecting impaired target encoding over large temporal intervals','Tkacz-Domb, S., & Yeshurun, Y.','Psychonomic Bulletin & Review, 28(6), 1885–1893','https://doi.org/10.3758/s13423-021-01943-8'],
+[2021,'The time-course of endogenous temporal attention: Super fast voluntary allocation of attention','Yeshurun, Y., & Tkacz-Domb, S.','Cognition, 206, 104506','https://doi.org/10.1016/j.cognition.2020.104506'],
+[2018,'The size of the attentional window when measured by the pupillary response to light','Tkacz-Domb, S., & Yeshurun, Y.','Scientific Reports, 8, 11878','https://doi.org/10.1038/s41598-018-30343-7'],
+[2017,'Spatial attention alleviates temporal crowding, but neither temporal nor spatial uncertainty are necessary for the emergence of temporal crowding','Tkacz-Domb, S., & Yeshurun, Y.','Journal of Vision, 17(3):9, 1–12','https://jov.arvojournals.org/article.aspx?articleid=2611262'],
+[2015,'Temporal crowding and its interplay with spatial crowding','Yeshurun, Y., Rashal, E., & Tkacz-Domb, S.','Journal of Vision, 15(3):11, 1–16','https://doi.org/10.1167/15.3.11']];
+const talks=[
+[2026,'Examining age-related differences in visual search behavior using cursor trajectories','Tkacz-Domb, S., Oie, K. S., Kravitz, D. J., & Mitroff, S. R.','Poster, Vision Sciences Society','#visual-search'],
+[2024,'Greater interference between ongoing perception and working memory across the lifespan for both high- and low-level visual features','Tkacz-Domb, S., Shomstein, S., & Kravitz, D. J.','Talk, Psychonomic Society, New York City',''],
+[2024,'The influence of visual perception on working memory throughout the adult lifespan','Tkacz-Domb, S., Shomstein, S., & Kravitz, D. J.','Poster, Vision Sciences Society. Journal of Vision, 24(10), 529','https://doi.org/10.1167/jov.24.10.529']];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),every=[...papers,...talks];
+const li=(p,i)=>`<li><span class="y">${p[0]}</span><div><h3>${p[4]?`<a href="${p[4]}">${esc(p[1])}</a>`:esc(p[1])}</h3><p>${esc(p[2]).replace('Tkacz-Domb, S.','<strong>Tkacz-Domb, S.</strong>')}</p><p class="small soft">${esc(p[3])}</p></div><button class="b" data-i="${i}">Copy citation</button></li>`;
+$('pubs').innerHTML=papers.map(li).join('');$('conf').innerHTML=talks.map((p,i)=>li(p,i+papers.length)).join('');
+$('publications').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const p=every[b.dataset.i];try{await navigator.clipboard.writeText(`${p[2]} (${p[0]}). ${p[1]}. ${p[3]}.${p[4][0]==='h'?' '+p[4]:''}`);b.textContent='Copied'}catch{b.textContent='Copy blocked'}setTimeout(()=>b.textContent='Copy citation',1800)});
+
+winUpd(true);faceUpd();timeUpd();route(true);
+}
+</script>
+</body>
+</html>
