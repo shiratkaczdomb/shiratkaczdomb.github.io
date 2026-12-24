@@ -126,13 +126,13 @@ input[type=range]{width:min(280px,100%);height:44px;accent-color:var(--red)}
 </article>
 
 <article class="view proj" id="attentional-window" hidden>
-<div class="in head"><a class="back" href="#projects">All projects</a><h1>The size of the attentional window</h1><p>The eyes stay still while covert attention moves. The pupil shows where it went.</p><p class="mt">Methods: pupillometry, eye tracking</p></div>
+<div class="in head"><a class="back" href="#projects">All projects</a><h1>The size of the attentional window</h1><p>The eyes stay still while covert attention moves. Pupil size reveals where attention is directed.</p><p class="mt">Methods: pupillometry, eye tracking</p></div>
 <div class="in lab"><div class="stage" id="s-window" style="background:var(--grey)"></div><div class="ctl"><div><p class="lbl" id="l-side">Attend covertly to the</p><div class="seg" id="side" role="group" aria-labelledby="l-side"><button class="b" aria-pressed="false">Dark side</button><button class="b" aria-pressed="true">Bright side</button></div></div><div><p class="lbl" id="l-deg">Distance of the disks from the T</p><div class="seg" id="deg" role="group" aria-labelledby="l-deg"><button class="b" aria-pressed="true">1°</button><button class="b" aria-pressed="false">2°</button><button class="b" aria-pressed="false">3°</button><button class="b" aria-pressed="false">4°</button></div></div>
 <div class="row" style="flex-wrap:nowrap;gap:18px"><svg id="eye" viewBox="0 0 120 64" width="120" style="flex:none" role="img" aria-label="An eye looking straight ahead"><path d="M4 32Q60-18 116 32Q60 82 4 32Z" fill="#fff" stroke="#12242d" stroke-width="2.5"/><circle cx="60" cy="32" r="23" fill="#8a9aa2" stroke="#12242d" stroke-width="2"/><circle id="pup" cx="60" cy="32" r="8" fill="#0a0a0a" style="transition:r .7s ease"/></svg><p class="small"><strong>Gaze:</strong> center, always<br><strong>Pupil:</strong> <span id="pt"></span></p></div>
 <p class="st" id="t-window" role="status"></p><p class="small soft">This is an illustration of the task, not an exact copy of the experiment.</p></div></div>
 <div class="in txt"><section><h2>Question</h2><p>When attention is focused as narrowly as possible, how wide an area does it still cover?</p></section>
 <section><h2>Study</h2><p>People looked at the center and covertly attended to a T on the left or right, counting how often it turned upright. Bright disks surrounded one T and dark disks the other, at different distances. Trials in which the eyes moved were excluded.</p></section>
-<section><h2>Findings</h2><p>With disks 1° away, the pupil was smaller when people attended to the bright side. From 2° on there was no reliable difference. The window around the target is therefore at least 2° in diameter.</p></section></div>
+<section><h2>Findings</h2><p>When the disks were 1° away from the target, the pupil was smaller when participants attended to the bright side than to the dark side. At distances of 2° or more, there was no reliable difference in pupil size. These findings suggest that the attentional window extends at least 1° from the target in each direction, corresponding to a diameter of at least 2°.</p></section></div>
 <div class="in refs"><h2>Paper</h2><p>Tkacz-Domb, S., &amp; Yeshurun, Y. (2018). <a href="https://doi.org/10.1038/s41598-018-30343-7">The size of the attentional window when measured by the pupillary response to light</a>. Scientific Reports, 8, 11878.</p><p class="small soft">The change in pupil size is exaggerated here so that it can be seen.</p><div class="row"><span></span><a class="b" href="#temporal-crowding">Next: Crowding in time</a></div></div>
 </article>
 
@@ -312,8 +312,8 @@ addEventListener('hashchange',()=>route(false));
 let bright=true,deg=1;
 const winUpd=(redraw)=>{if(redraw||!$('s-window').firstChild)$('s-window').innerHTML=drawWindow(bright,deg,true);
   else{$('att').style.transform=`translateX(${(bright?1:-1)*202.5}px)`;$('s-window').querySelector(`path[fill="${RED}"]`).setAttribute('transform',`translate(400 250) scale(${bright?1:-1} 1)`)}
-  const near=deg===1;$('pup').setAttribute('r',near?(bright?6:12):9);$('pup').style.r=near?(bright?6:12):9;$('pt').textContent=near?(bright?'narrower':'wider'):'no difference';
-  $('t-window').textContent=near?`The dashed circle marks covert attention. It is on the ${bright?'bright':'dark'} side, so the pupil becomes slightly ${bright?'narrower':'wider'}, although the eyes have not moved.`:`At ${deg}° the disks fall outside the attended area. The pupil is the same for the bright and the dark side.`};
+  const near=deg===1;$('pup').setAttribute('r',near?(bright?6:12):9);$('pup').style.r=near?(bright?6:12):9;$('pt').textContent=near?(bright?'smaller':'larger'):'no difference';
+  $('t-window').textContent=near?`The dashed circle marks covert attention. It is on the ${bright?'bright':'dark'} side, so the pupil becomes slightly ${bright?'smaller':'larger'}, although the eyes have not moved.`:`At ${deg}° the disks fall outside the attended area. The pupil is the same for the bright and the dark side.`};
 seg('side',i=>{bright=i===1;winUpd()});seg('deg',i=>{deg=i+1;winUpd(true)});
 
 /* ===== faces ===== */
